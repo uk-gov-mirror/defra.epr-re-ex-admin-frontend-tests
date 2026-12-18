@@ -71,7 +71,7 @@ services:
 
   ################################################################################
   cdp-uploader:
-    image: defradigital/cdp-uploader:1.19.0@sha256:7aaa9b592b5243cdd819c9fd61b0ed1beede2cc69b4e0ba6e662cb4c6e7f26a6
+    image: defradigital/cdp-uploader:1.33.0@sha256:00e2f53396275e27fd842358ffcaffafd3383591000e74e3d3546f2b7acba839
     ports:
       - '7337:7337'
     depends_on:
@@ -134,7 +134,7 @@ services:
       retries: 3
 
   epr-re-ex-entra-stub:
-    image: defradigital/epr-re-ex-entra-stub:0.87.0@sha256:84aed5bb7e1bd9f425e637d34f95f7dfbe76c4fd628a1ebdcfc40ba46ebf75dc
+    image: defradigital/epr-re-ex-entra-stub:0.219.0@sha256:dbe61bde4440b566eed140de2b54d9f927df0265f4ed1815359be8a28d84d890
     ports:
       - 3010:3010
     environment:
@@ -146,7 +146,7 @@ services:
       retries: 3
 
   defra-id-stub:
-    image: defradigital/cdp-defra-id-stub:0.36.0@sha256:ad65e553ffd03f1f9ef6bc6a82d665a1643f7efa2daeb00775d6c20b0132dfa3
+    image: defradigital/cdp-defra-id-stub:0.38.0@sha256:8a8cc469988a4e0c5ff6f9cab25b45b2b03a49f0d82b2e59ce0cf1faa8595cad
     ports:
       - '3200:3200'
     depends_on:
